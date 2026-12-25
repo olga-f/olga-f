@@ -13,7 +13,7 @@ Here is the current weather for Almeria:
  <b>08:20</b> 
 and sets at <b>17:58</b>
 <br/>
-<small><i>Last updated: Thursday 24 December at 23:19 CET </i></small>
+<small><i>Last updated: Friday 25 December at 04:49 CET </i></small>
 <br/>
 
 <br/>
