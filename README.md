@@ -7,13 +7,13 @@ I am a software engineer originally from Ukraine 🇺🇦 living in Almeria, Spa
 
 
 Here is the current weather for Almeria:
-<b> 12°C, 
+<b> 9°C, 
  clear sky.
 </b> <img width="50" src=https:&#x2F;&#x2F;openweathermap.org&#x2F;img&#x2F;wn&#x2F;01n.png></img> Today the sun rises at
- <b>08:21</b> 
-and sets at <b>18:01</b>
+ <b>08:22</b> 
+and sets at <b>18:02</b>
 <br/>
-<small><i>Last updated: Tuesday 29 December at 23:56 CET </i></small>
+<small><i>Last updated: Wednesday 30 December at 05:04 CET </i></small>
 <br/>
 
 <br/>
